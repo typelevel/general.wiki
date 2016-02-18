@@ -15,6 +15,7 @@ You can already add proposals for the Unconference here. Please use the followin
 
 If you don't want to give a talk, you can still use the template, but write _(wishlist)_ in the title.
 Prospective participants or speakers/moderators, please feel free to add yourself if you're interested.
+This page is informal – talks can be listed here to gauge interest and connect with people who have similar interests.
 
 **This is a wiki, feel free to edit away!**
 
