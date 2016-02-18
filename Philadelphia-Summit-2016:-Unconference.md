@@ -27,3 +27,11 @@ This page is informal – talks can be listed here to gauge interest and connect
 * Speaker: Lars Hupel (@larsrh)
 * Length: 30 min
 * Description: Isabelle is a theorem prover which is written mostly in Standard ML. However, it uses Scala as its "systems programming language", e.g. for the IDE plugin and the underlying communication protocol. That Scala API is written in a completely different style than usual in Scala. To be able to reuse it in different context, I've applied some tricks to make it more well-behaved: introduction of type classes, class-loading magic against mutable state and replacing actors by monadic futures. All that with no changes to the original code. I will demonstrate some of the tricks I've learned during that process.
+
+### Fun and Games with Doobie and Cofree
+
+* Type: talk/demo
+* Speaker: Rob Norris (@tpolecat)
+* Length: 30 min
+* Description: One of the great things about functional programming with interesting types is that APIs can often be applied in unexpected ways. In this talk I will demonstrate using the Cofree comonad (which provides a useful generic way of working with recursive structures) with doobie's pure monadic API to provide a natural mapping from a recursive structure to an efficient relational representation.
+* Trigger warning: fixpoints
