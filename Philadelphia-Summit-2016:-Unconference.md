@@ -43,3 +43,10 @@ This page is informal – talks can be listed here to gauge interest and connect
 * Speaker: Ratan Sebastian (@ratansebastian)
 * Length: 30 min
 * Description: I recently came across some code that was dynamically verifying that the stages of a pipeline ( a list of functions ) could be composed ( the input of a stage was a subset of the outputs of previous stages ). I figured there had to be a way to do this kind of verification at the type level and this started my first peak under the hood of Shapeless. I came up with a solution that seems pretty generic and novel to me. I'd like to demo it. Also hope to present some broader type level programming intuitions that I came to in the process as a n00b. An early version of the solution is [here](https://gist.github.com/rjsvaljean/7be5918f5a4b08738a72)
+
+### End-to-End HTTP Streaming with Finch
+
+* Type: talk/demo
+* Speaker: Vladimir Kostyukov (@vkostyukov)
+* Length: 30 min
+* Description: Finch 0.10 was shipped with an initial HTTP streaming support powered by Twitter's [AsyncStream](https://github.com/twitter/util/blob/develop/util-core/src/main/scala/com/twitter/concurrent/AsyncStream.scala). So it's now very possible (and easy!) to enable an idiomatic request/response streaming for Finch endpoints. In this talk/demo, we will walk through `AsyncStream` API and see how it's incorporated in Finch. No Finch/Finagle experience is required: having a basic understanding how `List.map` and `List.foldLeft` work is sufficiently enough to start writing streaming endpoints.
