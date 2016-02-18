@@ -35,3 +35,11 @@ This page is informal – talks can be listed here to gauge interest and connect
 * Length: 30 min
 * Description: One of the great things about functional programming with interesting types is that APIs can often be applied in unexpected ways. In this talk I will demonstrate using the Cofree comonad (which provides a useful generic way of working with recursive structures) with doobie's pure monadic API to provide a natural mapping from a recursive structure to an efficient relational representation.
 * Trigger warning: fixpoints
+
+
+### Automatic context passing with Shapeless
+
+* Type: talk/demo
+* Speaker: Ratan Sebastian (@ratansebastian)
+* Length: 30 min
+* Description: I recently came across some code that was dynamically verifying that the stages of a pipeline ( a list of functions ) could be composed ( the input of a stage was a subset of the outputs of previous stages ). I figured there had to be a way to do this kind of verification at the type level and this started my first peak under the hood of Shapeless. I came up with a solution that seems pretty generic and novel to me. I'd like to demo it. Also hope to present some broader type level programming intuitions that I came to in the process as a n00b. An early version of the solution is [here](https://gist.github.com/rjsvaljean/7be5918f5a4b08738a72)
