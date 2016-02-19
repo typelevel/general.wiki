@@ -89,3 +89,9 @@ We should attempt to put together an agenda for discussion beforehand.
 * Moderator: TBD
 * Length: 30 min
 * Description: Are local instances evil or something valuable and distinctive which Scala has to offer? Are lawless type classes unredeemable reprobates, or can they be managed and put to good use? There is controversy in the Typelevel community on these and related questions which has an effect on the evolution of Typelevel libraries, especially Algebra, Cats, Alleycats and Kittens. This round table will give us an opportunity to present all sides of the debate and come to a consensus which we can build on.
+
+### "Type Class" or "Typeclass"
+* Type: brawl
+* Moderator: none
+* Length: eternal
+
