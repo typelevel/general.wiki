@@ -82,7 +82,7 @@ We should attempt to put together an agenda for discussion beforehand.
 * Type: round table
 * Moderator: An organizer/PC member
 * Length: 30 min
-* Description: Report back from the organizers and PC on how the organization of conference went. Things that went well, things that went not so well, lessons we should learn for next time.
+* Description: Report back from the organizers and PC on how the organization of the conference went. Things that went well, things that went not so well, lessons we should learn for next time.
 
 ### Type classes, laws and local instances
 * Type: round table
