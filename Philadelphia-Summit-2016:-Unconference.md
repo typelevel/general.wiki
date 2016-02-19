@@ -56,7 +56,7 @@ This page is informal – talks can be listed here to gauge interest and connect
 * Speaker: Jan Christopher Vogt (@cvogt)
 * Length: 10 min
 * URL: http://github.com/xdotai/diff
-* Description: At xdotai we built an open source tool to quickly and easily see the exact differences between to larger, nested Scala object made out of case classes, collections, etc. It's implemented using a type classes and Shapeless. I could give a short demo and a quick run through the implementation.
+* Description: At xdotai we built an open source tool to quickly and easily see the exact differences between two larger, nested Scala object made out of case classes, collections, etc. It's implemented using a type classes and Shapeless. I could give a short demo and a quick run through the implementation.
 
 ### Cuckoo: Typelevel Scala as a Typesafe Scala plugin?
 * Type: demo
