@@ -50,3 +50,11 @@ This page is informal – talks can be listed here to gauge interest and connect
 * Speaker: Vladimir Kostyukov (@vkostyukov)
 * Length: 30 min
 * Description: Finch 0.10 was shipped with an initial HTTP streaming support powered by Twitter's [AsyncStream](https://github.com/twitter/util/blob/develop/util-core/src/main/scala/com/twitter/concurrent/AsyncStream.scala). So it's now very possible (and easy!) to enable an idiomatic request/response streaming for Finch endpoints. In this talk/demo, we will walk through `AsyncStream` API and see how it's incorporated in Finch. No Finch/Finagle experience is required: having a basic understanding how `List.map` and `List.foldLeft` work is sufficiently enough to start writing streaming endpoints.
+
+### Visually diffing Scala data structures
+* Type: demo
+* Speaker: Jan Christopher Vogt (@cvogt)
+* Length: 10 min
+* URL: http://github.com/xdotai/diff
+* Description: At xdotai we built an open source tool to quickly and easily see the exact differences between to larger, nested Scala object made out of case classes, collections, etc. It's implemented using a type classes and Shapeless. I could give a short demo and a quick run through the implementation.
+
