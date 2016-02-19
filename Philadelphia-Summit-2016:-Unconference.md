@@ -58,3 +58,34 @@ This page is informal – talks can be listed here to gauge interest and connect
 * URL: http://github.com/xdotai/diff
 * Description: At xdotai we built an open source tool to quickly and easily see the exact differences between to larger, nested Scala object made out of case classes, collections, etc. It's implemented using a type classes and Shapeless. I could give a short demo and a quick run through the implementation.
 
+### Cuckoo: Typelevel Scala as a Typesafe Scala plugin?
+* Type: demo
+* Speaker: Miles Sabin
+* Length: 15 min
+* Description: Cuckoo is a proof of concept demonstrating that contrary to popular belief it's possible to alter the Scala parser and name/typer using a compiler plugin in a vanilla released Scala compiler. I'll demo the plugin, and discuss of the pros and cons of plugins vs. a forked compler.
+
+### Typelevel: Mission and Governance
+* Type: round table
+* Moderator: To be nominated on the day
+* Length: 60 min
+* Description: Focussed discussion of the following topics and anything else relevant as decided on the day,
+  * Discussion about Typelevel's aims and purposes, decision making processes and general constitution.
+  * Can/should Typelevel have a "corporate voice"?
+  * What are the membership criteria for prospective Typelevel projects?
+  * How should Typelevel reach out to the wider Scala community?
+  * How can Typelevel be more diverse?
+  * Should there be a non-profit Typelevel corporate entity?
+
+We should attempt to put together an agenda for discussion beforehand.
+
+### Organizers and Programme Committee report
+* Type: round table
+* Moderator: An organizer/PC member
+* Length: 30 min
+* Description: Report back from the organizers and PC on how the organization of conference went. Things that went well, things that went not so well, lessons we should learn for next time.
+
+### Type classes, laws and local instances
+* Type: round table
+* Moderator: TBD
+* Length: 30 min
+* Description: Are local instances evil or something valuable and distinctive which Scala has to offer? Are lawless type classes unredeemable reprobates, or can they be managed and put to good use? There is controversy in the Typelevel community on these and related questions which has an effect on the evolution of Typelevel libraries, especially Algebra, Cats, Alleycats and Kittens. This round table will give us an opportunity to present all sides of the debate and come to a consensus which we can build on.
