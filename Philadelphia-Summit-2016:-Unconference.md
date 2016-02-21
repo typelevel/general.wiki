@@ -97,6 +97,12 @@ We should attempt to put together an agenda for discussion beforehand.
 * Length: 30 min
 * Description: Are local instances evil or something valuable and distinctive which Scala has to offer? Are lawless type classes unredeemable reprobates, or can they be managed and put to good use? There is controversy in the Typelevel community on these and related questions which has an effect on the evolution of Typelevel libraries, especially Algebra, Cats, Alleycats and Kittens. This round table will give us an opportunity to present all sides of the debate and come to a consensus which we can build on.
 
+### "How do dogs relate to cats?"
+* Type: round-table
+* Moderator: stew
+* Length: a couple of thousands of seconds
+* Description: We have had a hard time figuring out what role generic data structures should play in cats. We eschewed `IList` and `Maybe` from scalaz, but we embraced creating our `Xor` instead of using `scala.Either`. We currently have `Streaming` in cats (but perhaps not for long).  Stew has started collecting all these data-structures in the [dogs](https://github.com/stew/dogs) project, but he is unsure if dogs should depend on cats or cats should depend on dogs. On one hand it would be nice to start to create what might become somewhat of an alternate standard library that cats and other projects could sit on, but when trying to create a better standard library, one finds oneself quickly yearning for some of the typeclasses in cats. The purpose of this session would be to figure out how we can reach a consensus on what data-structures we should have in cats, and which don't belong, and to figure out how all these libraries (including algebra) should relate.
+
 ### "Type Class" or "Typeclass"
 * Type: brawl
 * Moderator: none
