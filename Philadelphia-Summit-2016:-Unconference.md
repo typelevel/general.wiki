@@ -63,7 +63,7 @@ This page is informal – talks can be listed here to gauge interest and connect
 * Speaker: Jan Christopher Vogt (@cvogt)
 * Length: 5 min
 * URL: https://gist.github.com/cvogt/1ff6b368f511bd292d0a
-* Description: At xdotai we contributed a patch to Monocle that allows generating lenses for chained paths into case classes and built a tiny wrapper for ad-hoc lenses on top of it. Instead of a.copy(b = a.b.copy(c = 5)) you can now do a.lens(_.b.c).set(5) as well as a.lens(_.b.c).modify(_ + 1).
+* Description: At xdotai we contributed a patch to Monocle that allows generating lenses for chained paths into case classes and built a tiny wrapper for ad-hoc lenses on top of it. Instead of `a.copy(b = a.b.copy(c = 5))` you can now do `a.lens(_.b.c).set(5)` as well as `a.lens(_.b.c).modify(_ + 1)`.
 
 ### Cuckoo: Typelevel Scala as a Typesafe Scala plugin?
 * Type: demo
