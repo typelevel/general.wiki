@@ -107,7 +107,7 @@ We should attempt to put together an agenda for discussion beforehand.
 * Type: round table
 * Moderator: TBD
 * Length: 30 minutes
-* Description: The `IO`monad is an invaluable tool when writing purely functional programs, but Cats has none. Similarly, an asynchronous `Task` monad is also missing. With [FS2](https://github.com/functional-streams-for-scala/fs2) on the horizon, should Cats have users pull in FS2 for `Task`? Should Cats have it's own `Task`? Should it just have a simple `IO`? If we have both what do we do about `LiftIO`, `CatchIO`, etc? Let's gather and figure this out.
+* Description: The `IO`monad is an invaluable tool when writing purely functional programs, but Cats has none. An asynchronous `Task` monad is also missing. With [FS2](https://github.com/functional-streams-for-scala/fs2) on the horizon, should Cats have users pull in FS2 for `Task`? Should Cats have it's own `Task`? Should it just have a simple `IO`? If we have both what do we do about `LiftIO`, `CatchIO`, etc? Let's gather and figure this out.
 * [Write-up discussing some designs for a Task monad](https://gist.github.com/alexandru/55a6038c2fe61025d555)
 
 ### "Type Class" or "Typeclass"
