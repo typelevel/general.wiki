@@ -94,7 +94,7 @@ We should attempt to put together an agenda for discussion beforehand.
   * Lightbend Scala/Typelevel Scala/Dotty.
   * The standard library and alternatives.
   * Typelevel's relationship with Typesafe/Lightbend.
-  * How should Typelevel work with the Scala Centre/EPFL?
+  * How should Typelevel work with EPFL?
   * The status of the SIP/SLIP process(es).
 
 We should attempt to put together an agenda for discussion beforehand.
