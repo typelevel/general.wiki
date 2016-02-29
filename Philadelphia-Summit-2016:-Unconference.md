@@ -91,6 +91,7 @@ We should attempt to put together an agenda for discussion beforehand.
 * Length: 60 min
 * Description: Focussed and constructive discussion of the following topics and anything else relevant as decided on the day,
   * The evolution of Scala and its ecosystem.
+  * Lightbend Scala/Typelevel Scala/Dotty.
   * The standard library and alternatives.
   * Typelevel's relationship with Typesafe/Lightbend.
   * How should Typelevel work with the Scala Centre/EPFL?
