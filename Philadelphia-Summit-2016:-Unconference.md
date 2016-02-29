@@ -85,6 +85,19 @@ This page is informal – talks can be listed here to gauge interest and connect
 
 We should attempt to put together an agenda for discussion beforehand.
 
+### Whither Scala?
+* Type: round table
+* Moderator: To be nominated on the day
+* Length: 60 min
+* Description: Focussed and constructive discussion of the following topics and anything else relevant as decided on the day,
+  * The evolution of Scala and its ecosystem.
+  * The standard library and alternatives.
+  * Typelevel's relationship with Typesafe/Lightbend.
+  * How should Typelevel work with the Scala Centre/EPFL?
+  * The status of the SIP/SLIP process(es).
+
+We should attempt to put together an agenda for discussion beforehand.
+  
 ### Organizers and Programme Committee report
 * Type: round table
 * Moderator: An organizer/PC member
