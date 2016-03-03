@@ -30,12 +30,7 @@ This page is informal – talks can be listed here to gauge interest and connect
 
 ### Fun and Games with Doobie and Cofree
 
-* Type: talk/demo
-* Speaker: Rob Norris (@tpolecat)
-* Length: 30 min
-* Description: One of the great things about functional programming with interesting types is that APIs can often be applied in unexpected ways. In this talk I will demonstrate using the Cofree comonad (which provides a useful generic way of working with recursive structures) with doobie's pure monadic API to provide a natural mapping from a recursive structure to an efficient relational representation.
-* Trigger warning: fixpoints
-
+*Withdrawn, sorry. I'll try to do this on Saturday. - rob*
 
 ### Automatic context passing with Shapeless
 
