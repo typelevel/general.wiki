@@ -119,9 +119,9 @@ We should attempt to put together an agenda for discussion beforehand.
 
 ### "Teaching Typelevel Scala"
 * Type: round-table
-* Moderator: davegurnell
+* Moderator: Dave Gurnell (@davegurnell)
 * Length: 30 min (or maybe 60 min... unsure)
-* Description: Round-table discussion about tools and teaching material to help people get into Scala and Typelevel libraries. What are we developing? What can people get involved with? Can we brainstorm new and awesome ideas? Improvements to documentation? And so on.
+* Description: This is the session Noel proposed following Raul's talk yesterday. A round-table discussion about tools and teaching material to help people get into Scala and Typelevel. What are we developing? What can people get involved with? Can we brainstorm new and awesome ideas? Improvements to documentation? Teaching methodologies and content? And so on.
 
 
 
