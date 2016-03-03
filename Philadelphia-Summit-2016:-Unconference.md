@@ -121,7 +121,7 @@ We should attempt to put together an agenda for discussion beforehand.
 * Type: round-table
 * Moderator: davegurnell
 * Length: 30 min (or maybe 60 min... unsure)
-* Description: Round-table discussion about tools and teaching material to help people get into Scala and Typelevel libraries. What are we developing? What can people get involved with? Can we brainstorm new and awesome ideas? And so on.
+* Description: Round-table discussion about tools and teaching material to help people get into Scala and Typelevel libraries. What are we developing? What can people get involved with? Can we brainstorm new and awesome ideas? Improvements to documentation? And so on.
 
 
 
